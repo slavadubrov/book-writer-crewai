@@ -1,5 +1,14 @@
 # book-writer-crewai
 
+![Turn a book idea into ordered chapters. Book brief, crewai tasks, manuscript.](docs/workflow.svg)
+
+With [uv](https://docs.astral.sh/uv/) and Make, run these commands from the repository root. Python 3.14 is the default.
+
+```sh
+make setup
+make test
+```
+
 This is a simple example project written to demonstrate the use of the [CrewAI](https://github.com/crewaiinc/crewai) framework together with a [Serper](https://serper.dev) search agent framework.
 
 ## Overview
@@ -17,7 +26,7 @@ This is a simple example project written to demonstrate the use of the [CrewAI](
 
 ## Quick Start
 
-1. **Install dependencies** (requires Python >=3.13):
+1. **Install dependencies** (requires Python >=3.12):
 
    ```sh
    uv sync

@@ -8,7 +8,6 @@ from crewai import Agent, Crew, Process, Task
 from crewai.project import CrewBase, agent, crew, task
 from crewai_tools import SerperDevTool
 from dotenv import load_dotenv
-from langchain_openai import ChatOpenAI
 
 from book_writer.constants import WRITE_BOOK_CHAPTER_MODEL_NAME as MODEL_NAME
 from book_writer.custom_types import Chapter
@@ -22,7 +21,6 @@ class WriteBookChapterCrew:
 
     agents_config = "config/agents.yaml"
     tasks_config = "config/tasks.yaml"
-    llm = ChatOpenAI(model=MODEL_NAME)
 
     @agent
     def researcher(self) -> Agent:
@@ -36,7 +34,7 @@ class WriteBookChapterCrew:
         return Agent(
             config=self.agents_config["researcher"],
             tools=[search_tool],
-            llm=self.llm,
+            llm=MODEL_NAME,
         )
 
     @agent
@@ -46,7 +44,7 @@ class WriteBookChapterCrew:
         """
         return Agent(
             config=self.agents_config["writer"],
-            llm=self.llm,
+            llm=MODEL_NAME,
         )
 
     @task
