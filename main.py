@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 import asyncio
+from pathlib import Path
 
 from crewai.flow.flow import Flow, listen, start
 from dotenv import load_dotenv
@@ -72,10 +73,10 @@ class BookFlow(Flow[BookState]):
         tasks = []
 
         async def write_single_chapter(chapter_outline):
-            output = (
+            output = await (
                 WriteBookChapterCrew()
                 .crew()
-                .kickoff(
+                .kickoff_async(
                     inputs={
                         "goal": self.state.goal,
                         "topic": self.state.topic,
@@ -129,8 +130,9 @@ class BookFlow(Flow[BookState]):
         filename = f"./{book_title.replace(' ', '_')}.md"
 
         # Save the combined content into the file
-        with open(filename, "w", encoding="utf-8") as file:
-            file.write(book_content)
+        await asyncio.to_thread(
+            Path(filename).write_text, book_content, encoding="utf-8"
+        )
 
         print(f"Book saved as {filename}")
         return book_content
