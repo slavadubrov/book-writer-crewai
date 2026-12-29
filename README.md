@@ -53,3 +53,5 @@ an estimate, not a measured run.
 
 `make help` lists all targets. `make check` runs Ruff, Pyrefly, Skylos and the tests. The tests run the whole program
 against a local server that answers like OpenAI and Serper, so they need no key. Python 3.12 or newer; the default is 3.14.
+
+License: [MIT](LICENSE) for my changes. The parts that come from crewAI's example, such as the prompts, belong to crewAI.

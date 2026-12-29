@@ -3,6 +3,7 @@ name = "book-writer-crewai"
 version = "0.1.0"
 description = "crewAI flow: one crew outlines a book, then one crew per chapter researches and writes"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "crewai[tools]>=1.15",
