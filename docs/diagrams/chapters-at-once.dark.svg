@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="602" viewBox="0 0 840 602" role="img" preserveAspectRatio="xMidYMid meet" data-visual-system="byte-diagram-v2" data-theme="dark" aria-labelledby="book-chapters-title book-chapters-desc" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+<title id="book-chapters-title">All chapters are written from one outline, four at a time</title><desc id="book-chapters-desc">A timeline from left to right. The outline crew, a researcher and an outliner, makes the outline: a title and a description for every chapter. Then the crews of chapters 1 to 4 start together, each with a researcher and a writer. Chapter 5 waits and starts when chapter 4 is done. When all crews are done, the code joins the chapters into one book in the order of the outline, not in the order in which they were finished. No crew sees the text of another chapter.</desc>
+<style data-visual-system="byte-diagram-v2">* { animation: none !important; }</style>
+<defs><marker id="book-chapters-arrow-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#EDF5F0"/></marker><marker id="book-chapters-arrow-fail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#FF6FB6"/></marker></defs>
+<rect width="840" height="602" rx="14" fill="#0C1210"/>
+<text x="32" y="48" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700" fill="#EDF5F0">All chapters are written from one outline, four at a time</text><text x="32" y="72" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#A8B8AF">Example with five chapters. The outliner decides how many there are.</text>
+<rect x="32" y="95" width="20" height="18" rx="5" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/><text x="60" y="108.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">agent at work</text><rect x="177" y="95" width="26" height="18" rx="5" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="5 4"/><text x="211" y="108.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">crew</text><rect x="263" y="95" width="20" height="18" rx="5" fill="#141D19" stroke="#71D6A8" stroke-width="1.5"/><text x="291" y="108.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">kept by the code</text>
+<rect x="32" y="290" width="170" height="64" rx="12" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="42" y="311" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#EDF5F0">outline crew</text>
+<rect x="38" y="320" width="88" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="82" y="337.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">researcher</text>
+<rect x="130" y="320" width="66" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="163" y="337.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">outliner</text>
+<path d="M202 322H222" fill="none" stroke="#EDF5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-flow)"/>
+<rect x="226" y="142" width="88" height="360" rx="10" fill="#141D19" stroke="#71D6A8" stroke-width="1.5"/>
+<text x="270" y="282" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#71D6A8" text-anchor="middle">outline</text>
+<text x="270" y="308" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">a title and a</text><text x="270" y="327" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">description</text><text x="270" y="346" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">for every</text><text x="270" y="365" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">chapter</text>
+<text x="32" y="424" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">Every researcher can</text><text x="32" y="443" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">search Google (Serper).</text><text x="32" y="462" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">Every writer is asked for</text><text x="32" y="481" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">about 3,000 words.</text>
+<path d="M314 174H338" fill="none" stroke="#FF6FB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-fail)"/>
+<rect x="342" y="142" width="330" height="64" rx="12" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="352" y="163" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#EDF5F0">chapter 1</text>
+<rect x="350" y="172" width="98" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="399" y="189.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">researcher</text>
+<rect x="452" y="172" width="212" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="558" y="189.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">writer</text>
+<path d="M672 174H696" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="696" cy="174" r="4" fill="#EDF5F0"/>
+<path d="M314 248H338" fill="none" stroke="#FF6FB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-fail)"/>
+<rect x="342" y="216" width="234" height="64" rx="12" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="352" y="237" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#EDF5F0">chapter 2</text>
+<rect x="350" y="246" width="90" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="395" y="263.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">researcher</text>
+<rect x="444" y="246" width="124" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="506" y="263.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">writer</text>
+<path d="M576 248H696" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="696" cy="248" r="4" fill="#EDF5F0"/>
+<path d="M314 322H338" fill="none" stroke="#FF6FB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-fail)"/>
+<rect x="342" y="290" width="294" height="64" rx="12" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="352" y="311" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#EDF5F0">chapter 3</text>
+<rect x="350" y="320" width="106" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="403" y="337.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">researcher</text>
+<rect x="460" y="320" width="168" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="544" y="337.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">writer</text>
+<path d="M636 322H696" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="696" cy="322" r="4" fill="#EDF5F0"/>
+<path d="M314 396H338" fill="none" stroke="#FF6FB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-fail)"/>
+<rect x="342" y="364" width="164" height="64" rx="12" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="352" y="385" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#EDF5F0">chapter 4</text>
+<rect x="350" y="394" width="88" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="394" y="411.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">researcher</text>
+<rect x="442" y="394" width="56" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="470" y="411.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">writer</text>
+<path d="M506 396H696" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="696" cy="396" r="4" fill="#EDF5F0"/>
+<path d="M314 470H512" fill="none" stroke="#FF6FB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-fail)"/>
+<rect x="516" y="438" width="164" height="64" rx="12" fill="#2B1622" stroke="#A8B8AF" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="526" y="459" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#EDF5F0">chapter 5</text>
+<rect x="524" y="468" width="88" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="568" y="485.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">researcher</text>
+<rect x="616" y="468" width="56" height="26" rx="6" fill="#EDF5F0" stroke="#EDF5F0" stroke-width="1.5"/>
+<text x="644" y="485.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0C1210" text-anchor="middle">writer</text>
+<path d="M680 470H696" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="696" cy="470" r="4" fill="#EDF5F0"/>
+<rect x="322" y="459" width="180" height="22" rx="6" fill="#0C1210" stroke="#FF6FB6" stroke-width="1"/><text x="412" y="474.5" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FF6FB6" text-anchor="middle">waits for a free place</text>
+<path d="M506 396H540V434" fill="none" stroke="#EDF5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-flow)"/>
+<text x="552" y="387" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">then 5 starts</text>
+<path d="M696 134V510" fill="none" stroke="#EDF5F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="696" y="126" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">wait for all</text>
+<path d="M696 285H712" fill="none" stroke="#EDF5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#book-chapters-arrow-flow)"/>
+<path d="M716 170h78l14 14v290h-92Z" fill="#141D19" stroke="#71D6A8" stroke-width="1.5" stroke-linejoin="round"/><path d="M794 170v14h14" fill="none" stroke="#71D6A8" stroke-width="1.5" stroke-linejoin="round"/><rect x="716" y="170" width="92" height="304" fill="none" stroke="none"/>
+<text x="728" y="196" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#71D6A8">the book</text>
+<text x="728" y="224" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDF5F0">chapter 1</text>
+<rect x="728" y="232" width="68" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<rect x="728" y="242" width="50" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<text x="728" y="272" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDF5F0">chapter 2</text>
+<rect x="728" y="280" width="68" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<rect x="728" y="290" width="50" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<text x="728" y="320" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDF5F0">chapter 3</text>
+<rect x="728" y="328" width="68" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<rect x="728" y="338" width="50" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<text x="728" y="368" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDF5F0">chapter 4</text>
+<rect x="728" y="376" width="68" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<rect x="728" y="386" width="50" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<text x="728" y="416" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDF5F0">chapter 5</text>
+<rect x="728" y="424" width="68" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<rect x="728" y="434" width="50" height="5" rx="2" fill="#2B3B33" stroke="none" stroke-width="1.5"/>
+<text x="32" y="538" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">time, not to scale</text>
+<path d="M150 534H696" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M689 529l7 5l-7 5" fill="none" stroke="#A8B8AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="762" y="494" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0" text-anchor="middle">in outline order</text>
+<text x="32" y="568" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#FF6FB6">Each chapter crew gets the topic, the goal and the outline. No crew sees the text of another chapter.</text>
+</svg>
