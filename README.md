@@ -1,75 +1,57 @@
 # book-writer-crewai
 
-![Turn a book idea into ordered chapters. Book brief, crewai tasks, manuscript.](docs/workflow.svg)
+This program turns a topic and a goal into a book in one Markdown file. A crew of two AI agents plans the chapters.
+Then one crew for each chapter researches and writes it.
 
-With [uv](https://docs.astral.sh/uv/) and Make, run these commands from the repository root. Python 3.14 is the default.
+Use it to get a first draft of a long text, or to see how a [crewAI](https://github.com/crewAIInc/crewAI) `Flow` starts
+one crew for each item of a list and joins the results in order. It is built from crewAI's example
+[write_a_book_with_flows](https://github.com/crewAIInc/crewAI-examples/tree/main/flows/write_a_book_with_flows). This
+version adds options for the topic, a limit of four crews at a time, and a book that is saved even if one chapter fails.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/chapters-at-once.dark.svg">
+  <img alt="Timeline of a book with five chapters. The outline crew makes one outline. Four chapter crews start together, and the fifth starts when one of them is done. The code waits for all crews and joins the chapters in outline order. No crew sees the text of another chapter." src="docs/diagrams/chapters-at-once.svg" width="840">
+</picture>
+
+## Write a book
+
+You need [uv](https://docs.astral.sh/uv/), an [OpenAI API key](https://platform.openai.com/api-keys) and a
+[Serper](https://serper.dev) key for Google search. Serper gives a new account 2,500 free searches.
 
 ```sh
 make setup
-make test
+cp .env-example .env   # add your two keys
+uv run main.py --topic "Testing Python services" \
+  --goal "A practical guide for backend developers" --out testing.md
 ```
 
-This is a simple example project written to demonstrate the use of the [CrewAI](https://github.com/crewaiinc/crewai) framework together with a [Serper](https://serper.dev) search agent framework.
+The terminal shows when each chapter starts and ends. Then the book is in `testing.md`. A file with that name is
+replaced. Without options, the program writes a book on Python design patterns for machine learning.
 
-## Overview
+The outliner decides how many chapters there are. If every researcher searches once, a book with 10 chapters needs
+33 model calls and 11 searches. The text of these chapters is about 40,000 output tokens, or $0.02 with
+[gpt-6-luna](https://developers.openai.com/api/docs/pricing). Research, reasoning and the outline come on top. This is
+an estimate, not a measured run.
 
-**book-writer-crewai** orchestrates autonomous AI agents to outline and write book chapters. It leverages CrewAI for building collaborative agent workflows and [uv](https://github.com/astral-sh/uv) for fast, modern Python dependency management.
+## Change it
 
-- **CrewAI**: A framework for orchestrating role-playing, autonomous AI agents. It enables agents to work together seamlessly, tackling complex tasks like outlining and writing book content.
-- **uv**: An extremely fast Python package and project manager, written in Rust. It replaces tools like pip and poetry, offering 10-100x faster performance for dependency management and virtual environments.
+| What | Where |
+| --- | --- |
+| Model, number of crews at the same time | `book_writer/constants.py` |
+| Roles and tasks of the agents, length of a chapter | `agents.yaml` and `tasks.yaml` in `book_writer/crews/*/config/` |
+| Order of the steps, format of the file | `main.py` |
+| Print every step of the agents | `verbose=True` in the `Crew(...)` call of a crew |
 
-## Features
+## What to expect
 
-- Define and run collaborative agent crews for outlining and writing books
-- YAML-based configuration for agents and tasks
-- Fast, reproducible Python environments with uv
+- Two chapters can explain the same thing, because no crew sees the text of another chapter. Nothing checks the facts.
+  Read the whole text before you use it.
+- If a chapter fails, the others are still written. The book names the missing chapter, and the exit code is 1.
+- crewAI sends anonymous usage data to its makers. `.env-example` shows how to turn this off.
 
-## Quick Start
+## Development
 
-1. **Install dependencies** (requires Python >=3.12):
+`make help` lists all targets. `make check` runs Ruff, Pyrefly, Skylos and the tests. The tests run the whole program
+against a local server that answers like OpenAI and Serper, so they need no key. Python 3.12 or newer; the default is 3.14.
 
-   ```sh
-   uv sync
-   ```
-
-2. **Configure environment variables**:
-
-   Copy `.env-example` to `.env` and fill in your OpenAI and Serper API keys:
-
-   ```sh
-   cp .env-example .env
-   # Edit .env and provide your keys
-   ```
-
-   The `.env` file should look like:
-
-   ```env
-   OPENAI_API_KEY=YOUR_OPENAI_API_KEY
-   SERPER_API_KEY=YOUR_SERPER_API_KEY
-   ```
-
-3. **Run the main script**:
-
-   ```sh
-   uv run main.py
-   ```
-
-4. **Project structure**:
-   - `book_writer/crews/outline_book_crew/` – Crew and config for outlining the book
-   - `book_writer/crews/write_book_chapter_crew/` – Crew and config for writing chapters
-
-## Pre-commit Hooks
-
-This project uses [pre-commit](https://pre-commit.com/) to ensure code quality and consistency. To set up pre-commit hooks, run:
-
-```sh
-uv run pre-commit install
-```
-
-This will automatically check and format your code on every commit, including checks for trailing whitespace, YAML/JSON validity, code formatting (ruff, isort), and more.
-
-## References
-
-- [CrewAI Documentation](https://github.com/crewaiinc/crewai)
-- [uv Documentation](https://github.com/astral-sh/uv)
-- [Serper Documentation](https://serper.dev)
+License: [MIT](LICENSE) for my changes. The parts that come from crewAI's example, such as the prompts, belong to crewAI.

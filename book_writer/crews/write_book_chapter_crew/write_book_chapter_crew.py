@@ -1,74 +1,44 @@
-"""
-Write Book Chapter Crew
-"""
+"""The crew that writes one chapter: a researcher, then a writer."""
 
-import os
-
-from crewai import Agent, Crew, Process, Task
+from crewai import LLM, Agent, Crew, Process, Task
 from crewai.project import CrewBase, agent, crew, task
 from crewai_tools import SerperDevTool
-from dotenv import load_dotenv
 
-from book_writer.constants import WRITE_BOOK_CHAPTER_MODEL_NAME as MODEL_NAME
+from book_writer.constants import MODEL_NAME
 from book_writer.custom_types import Chapter
-
-load_dotenv()
 
 
 @CrewBase
 class WriteBookChapterCrew:
-    """Write Book Chapter Crew"""
+    """Turns one planned chapter and the outline of the book into a Chapter."""
 
     agents_config = "config/agents.yaml"
     tasks_config = "config/tasks.yaml"
 
     @agent
     def researcher(self) -> Agent:
-        """
-        The researcher agent.
-        """
-        serper_api_key = os.getenv("SERPER_API_KEY")
-        search_tool = (
-            SerperDevTool(api_key=serper_api_key) if serper_api_key else SerperDevTool()
-        )
         return Agent(
             config=self.agents_config["researcher"],
-            tools=[search_tool],
-            llm=MODEL_NAME,
+            tools=[SerperDevTool()],
+            llm=LLM(model=MODEL_NAME, reasoning_effort="none"),
         )
 
     @agent
     def writer(self) -> Agent:
-        """
-        The writer agent.
-        """
-        return Agent(
-            config=self.agents_config["writer"],
-            llm=MODEL_NAME,
-        )
+        return Agent(config=self.agents_config["writer"], llm=MODEL_NAME)
 
     @task
     def research_chapter(self) -> Task:
-        """
-        The research chapter task.
-        """
-        return Task(
-            config=self.tasks_config["research_chapter"],
-        )
+        return Task(config=self.tasks_config["research_chapter"])
 
     @task
     def write_chapter(self) -> Task:
-        """
-        The write chapter task.
-        """
         return Task(config=self.tasks_config["write_chapter"], output_pydantic=Chapter)
 
     @crew
     def crew(self) -> Crew:
-        """Creates the Write Book Chapter Crew"""
         return Crew(
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
-            verbose=True,
         )
