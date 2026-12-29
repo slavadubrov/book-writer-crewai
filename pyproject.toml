@@ -1,17 +1,42 @@
 [project]
 name = "book-writer-crewai"
 version = "0.1.0"
-description = "Add your description here"
+description = "crewAI flow: one crew outlines a book, then one crew per chapter researches and writes"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "crewai[tools]>=0.140.0",
+    "crewai[tools]>=1.15",
+    "python-dotenv>=1.2",
 ]
 
 [dependency-groups]
-dev = ["ruff", "pyrefly", "skylos", "pytest",
-    "pre-commit>=4.2.0",
+dev = [
+    "pyrefly",
+    "pytest",
+    "ruff",
 ]
 
 [tool.uv]
 exclude-newer = "7 days"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning:crewai"]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"] # prompts and messages
+
+[tool.skylos]
+# Local files that are not in Git.
+exclude = [".env", ".env.*", ".skylos"]
+# Pyrefly checks the types here, and there is no pre-commit file.
+ignore = ["SKY-R101", "SKY-R104"]
+
+[tool.skylos.gate]
+max_high = 0
+max_quality = 100000 # complexity and style findings are advice
